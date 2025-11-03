@@ -1,0 +1,2128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calender 2021(Krish-9B)</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+  <div id="background-box1">
+    <div class="all"> 
+      <ol id="np">    
+       <span class="Home"><a href="#" id="jan" onclick="first()";>January</a></span>
+             <span class="Business"><a href="#" onclick="second()">February</a></span>
+             <span class="Help"><a href="#" onclick="third()">March</a></span>
+             <span class="More-Works"> <a href="#" onclick="forth()">April</a></span> 
+             <span class="Contact-Us"><a href="#" onclick="fifth()">May</a> </span>
+             <span class="Contact-Us"><a href="#" onclick="six()">June</a> </span>
+      </ol id="np">
+     </div class="all">
+  </div>
+  <div id='spin'></div>
+  <div id="background-box2">
+    <div class="all"> 
+      <ol id="np2">    
+       <span class="Home"><a href="#" onclick="seven()">July</a></span>
+             <span class="Business"><a href="#" onclick="eighth()">Augest</a></span>
+             <span class="Help"><a href="#" onclick="ninth()">September</a></span>
+             <span class="More-Works"> <a href="#" onclick="tenth()">October</a></span> 
+             <span class="Contact-Us"><a href="#" onclick="eleven()">November</a> </span>
+             <span class="Contact-Us"><a href="#" onclick="twelve()">December</a> </span>
+      </ol id="np2">
+     </div class="all">
+  </div>
+  <!-- <div class="all-months">
+  <div id="wheel2">  </div>
+        <div id="wheel" onmousedown="function wheel()">
+
+                <div class="sec"><span class="fa fa-bell-o">January</span></div>
+                <div class="sec"><span class="fa fa-comment-o">February</span></div>
+                <div class="sec"><span class="fa fa-smile-o">March</span></div>
+                <div class="sec"><span class="fa fa-heart-o">April</span></div>
+                <div class="sec"><span class="fa fa-star-o">May</span></div>
+                <div class="sec"><span class="fa fa-lightbulb-o">June</span></div>
+                <div class="sec"><span class="fa fa-lightbulb-o">July</span></div>
+                <div class="sec"><span class="fa fa-lightbulb-o">Augest</span></div>
+                <div class="sec"><span class="fa fa-lightbulb-o">September</span></div>
+                <div class="sec"><span class="fa fa-lightbulb-o">October</span></div>
+                <div class="sec"><span class="fa fa-lightbulb-o">November</span></div>
+                <div class="sec"><span class="fa fa-lightbulb-o">December</span></div>
+            </div>      
+   </div> 
+<div id="all">
+<ul>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li></li>
+<ul>         -->
+<div id="menu" onclick="menu()">Main Menu</div>  
+<!-- January Starts From Here -->
+<div id="January">
+            <div id="txt"></div>   
+<div class="month">      
+  <ul>
+    <li class="prev">&#10094;</li>
+    <li class="next">&#10095;</li>
+    <li>
+       January<br>
+      <span style="font-size:18px">2021</span>
+    </li>
+  </ul>
+</div>
+<ul class="weekdays">
+  <li>Sunday</li>
+  <li>Monday</li>
+  <li>Tueday</li>
+  <li>Wenesday</li>
+  <li>Thursday</li>
+  <li>Friday</li>
+  <li>Saturday</li>
+</ul>
+
+<ul class="days">  
+  <li></li>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li></li>
+  <li>1</li>
+  <li>2</li>
+  <li>3</li>
+  <li>4</li>
+  <li>5</li>
+  <li>6</li>
+  <li>7</li>
+  <li>8</li>
+  <li>9</li>
+  <li>10</li>
+  <li>11</li>
+  <li>12</li>
+  <li><span class="active" onclick="lohri()">13</span></li>
+  <li><span class="active" onclick="Sankranti()">14</span></li>
+  <li>15</li>
+  <li>16</li>
+  <li>17</li>
+  <li>18</li>
+  <li>19</li>
+  <li><span class="active" onclick="Guru()">20</span></li>
+  <li>21</li>
+  <li>22</li>
+  <li>23</li>
+  <li>24</li>
+  <li>25</li>
+  <li><span class="active" id="Republic" onclick="Republic()">26</span></li>
+  <li>27</li>
+  <li>28</li>
+  <li>29</li>
+  <li>30</li>
+  <li>31</li>
+</ul>
+</div>
+<!-- February Starts             -->
+<div id="February">
+  <div id="txt"></div>   
+<div class="month">      
+<ul>
+<li class="prev">&#10094;</li>
+<li class="next">&#10095;</li>
+<li>
+Febuary<br>
+<span style="font-size:18px">2021</span>
+</li>
+</ul>
+</div>
+
+<ul class="weekdays">
+<li>Sunday</li>
+<li>Monday</li>
+<li>Tueday</li>
+<li>Wenday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+</ul>
+
+<ul class="days">  
+<li></li>
+<li>1</li>
+<li>2</li>
+<li>3</li>
+<li>4</li>
+<li>5</li>
+<li>6</li>
+<li>7</li>
+<li>8</li>
+<li>9</li>
+<li>10</li>
+<li>11</li>
+<li>12</li>
+<li>13</li>
+<li>14</li>
+<li>15</li>
+<li><span class="active" onclick="Vasant()">16</span></li>
+<li>17</li>
+<li>18</li>
+<li><span class="active" onclick="Shivaji()">19</span></li>
+<li>20</li>
+<li>21</li>
+<li>22</li>
+<li>23</li>
+<li>24</li>
+<li>25</li>
+<li>26</li>
+<li>27</li>
+<li>28</li>
+</ul>
+</div>
+<!-- March Starts  -->          
+<div id="March">
+  <div id="txt"></div>   
+<div class="month">      
+<ul>
+<li class="prev">&#10094;</li>
+<li class="next">&#10095;</li>
+<li>
+March<br>
+<span style="font-size:18px">2021</span>
+</li>
+</ul>
+</div>
+
+<ul class="weekdays">
+<li>Sunday</li>
+<li>Monday</li>
+<li>Tueday</li>
+<li>Wenday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+</ul>
+
+<ul class="days">  
+<li></li>
+<li>1</li>
+<li>2</li>
+<li>3</li>
+<li>4</li>
+<li>5</li>
+<li>6</li>
+<li>7</li>
+<li>8</li>
+<li>9</li>
+<li>10</li>
+<li><span class="active" onclick="Shivaratri()">11</span></li>
+<li>12</li>
+<li>13</li>
+<li>14</li>
+<li>15</li>
+<li>16</li>
+<li>17</li>
+<li>18</li>
+<li>19</li>
+<li>20</li>
+<li>21</li>
+<li>22</li>
+<li>23</li>
+<li>24</li>
+<li>25</li>
+<li>26</li>
+<li>27</li>
+<li>28</li>
+<li><span class="active" onclick="Holi()">29</span></li>
+<li>30</li>
+<li>31</li>
+</ul>
+</div>
+<!-- April Starts             -->
+<div id="April">
+  <div id="txt"></div>   
+<div class="month">      
+<ul>
+<li class="prev">&#10094;</li>
+<li class="next">&#10095;</li>
+<li>
+April  
+<br>
+<span style="font-size:18px">2021</span>
+</li>
+</ul>
+</div>
+
+<ul class="weekdays">
+<li>Sunday</li>
+<li>Monday</li>
+<li>Tueday</li>
+<li>Wenday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+</ul>
+
+<ul class="days">  
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li>1</li>
+<li>2</li>
+<li>3</li>
+<li>4</li>
+<li>5</li>
+<li>6</li>
+<li>7</li>
+<li>8</li>
+<li>9</li>
+<li>10</li>
+<li>11</li>
+<li>12</li>
+<li>13</li>
+<li><span class="active" onclick="Vaisakhi()">14</span></li>
+<li>15</li>
+<li>16</li>
+<li>17</li>
+<li>18</li>
+<li>19</li>
+<li>20</li>
+<li><span class="active" onclick="Rama()">21</span></li>
+<li>22</li>
+<li>23</li>
+<li>24</li>
+<li><span class="active" onclick="Mahavir()">25</span></li>
+<li>26</li>
+<li>27</li>
+<li>28</li>
+<li>29</span></li>
+<li>30</li>
+</ul>
+</div>
+<!-- May Starts             -->
+<div id="May">
+  <div id="txt"></div>   
+<div class="month">      
+<ul>
+<li class="prev">&#10094;</li>
+<li class="next">&#10095;</li>
+<li>
+May<br>
+<span style="font-size:18px">2021</span>
+</li>
+</ul>
+</div>
+
+<ul class="weekdays">
+<li>Sunday</li>
+<li>Monday</li>
+<li>Tueday</li>
+<li>Wenday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+</ul>
+
+<ul class="days">  
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li>1</li>
+<li>2</li>
+<li>3</li>
+<li>4</li>
+<li>5</li>
+<li>6</li>
+<li>7</li>
+<li>8</li>
+<li>9</li>
+<li>10</li>
+<li>11</li>
+<li>12</li>
+<li>13</li>
+<li><span class="active" onclick="Ramzan()">14</span></li> 
+<li>15</li>
+<li>16</li>
+<li>17</li>
+<li>18</li>
+<li>19</li>
+<li>20</li>
+<li>21</li>
+<li>22</li>
+<li>23</li>
+<li>24</li>
+<li>25</li>
+<li><span class="active" onclick="Buddha()">26</span></li>
+<li>27</li>
+<li>28</li>
+<li>29</li>
+<li>30</li>
+<li>31</li>
+</ul>
+</div>
+<!-- June Starts             -->
+<div id="June">
+  <div id="txt"></div>   
+<div class="month">      
+<ul>
+<li class="prev">&#10094;</li>
+<li class="next">&#10095;</li>
+<li>
+June<br>
+<span style="font-size:18px">2021</span>
+</li>
+</ul>
+</div>
+
+<ul class="weekdays">
+<li>Sunday</li>
+<li>Monday</li>
+<li>Tueday</li>
+<li>Wenday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+</ul>
+
+<ul class="days">  
+<li></li>
+<li></li>
+<li>1</li>
+<li>2</li>
+<li>3</li>
+<li>4</li>
+<li>5</li>
+<li>6</li>
+<li>7</li>
+<li>8</li>
+<li>9</li>
+<li>10</li>
+<li>11</li>
+<li>12</li>
+<li>13</li>
+<li>14</li>
+<li>15</li>
+<li>16</li>
+<li>17</li>
+<li>18</li>
+<li>19</li>
+<li>20</li>
+<li>21</li>
+<li>22</li>
+<li>23</li>
+<li>24</li>
+<li>25</li>
+<li>26</li>
+<li>27</li>
+<li>28</li>
+<li>29</li>
+<li>30</li>
+</ul>
+</div>
+<!-- July Starts             -->
+<div id="July">
+  <div id="txt"></div>   
+<div class="month">      
+<ul>
+<li class="prev">&#10094;</li>
+<li class="next">&#10095;</li>
+<li>
+July<br>
+<span style="font-size:18px">2021</span>
+</li>
+</ul>
+</div>
+
+<ul class="weekdays">
+<li>Sunday</li>
+<li>Monday</li>
+<li>Tueday</li>
+<li>Wenday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+</ul>
+
+<ul class="days">  
+<li></li>
+<li></li>
+<li>1</li>
+<li>2</li>
+<li>3</li>
+<li>4</li>
+<li>5</li>
+<li>6</li>
+<li>7</li>
+<li>8</li>
+<li>9</li>
+<li>10</li>
+<li>11</li>
+<li>12</li>
+<li>13</li>
+<li>14</li>
+<li>15</li>
+<li>16</li>
+<li>17</li>
+<li>18</li>
+<li>19</li>
+<li>20</li>
+<li>21</li>
+<li>22</li>
+<li>23</li>
+<li>24</li>
+<li>25</li>
+<li>26</li>
+<li>27</li>
+<li>28</li>
+<li>29</li>
+<li>30</li>
+<li>31</li>
+</ul>
+</div>
+<!-- Augest Starts             -->
+<div id="Augest">
+  <div id="txt"></div>   
+<div class="month">      
+<ul>
+<li class="prev">&#10094;</li>
+<li class="next">&#10095;</li>
+<li>
+Augest<br>
+<span style="font-size:18px">2021</span>
+</li>
+</ul>
+</div>
+
+<ul class="weekdays">
+<li>Sunday</li>
+<li>Monday</li>
+<li>Tueday</li>
+<li>Wenday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+</ul>
+
+<ul class="days">  
+<li>1</li>
+<li>2</li>
+<li>3</li>
+<li>4</li>
+<li>5</li>
+<li>6</li>
+<li>7</li>
+<li>8</li>
+<li>9</li>
+<li>10</li>
+<li>11</li>
+<li>12</li>
+<li>13</li>
+<li>14</li>
+<li><span class="active" id="Independence" onclick="Independence()">15</span></li>
+<li>16</li>
+<li>17</li>
+<li>18</li>
+<li>19</li>
+<li>20</li>
+<li><span class="active" onclick="Onam()">21</span></li>
+<li><span class="active" onclick="Rakhi()">22</span></li>
+<li>23</li>
+<li>24</li>
+<li>25</li>
+<li>26</li>
+<li>27</li>
+<li>28</li>
+<li>29</li>
+<li><span class="active" onclick="Janmashtami()">30</span></li>
+<li>31</li>
+</ul>
+</div>
+<!-- September Starts             -->
+<div id="September">
+  <div id="txt"></div>   
+<div class="month">      
+<ul>
+<li class="prev">&#10094;</li>
+<li class="next">&#10095;</li>
+<li>
+September<br>
+<span style="font-size:18px">2021</span>
+</li>
+</ul>
+</div>
+
+<ul class="weekdays">
+<li>Sunday</li>
+<li>Monday</li>
+<li>Tueday</li>
+<li>Wenday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+</ul>
+
+<ul class="days">  
+<li></li>
+<li></li>
+<li></li>
+<li>1</li>
+<li>2</li>
+<li>3</li>
+<li>4</li>
+<li>5</li>
+<li>6</li>
+<li>7</li>
+<li>8</li>
+<li>9</li>
+<li><span class="active" onclick="Ganesh()">10</span></li>
+<li>11</li>
+<li>12</li>
+<li>13</li>
+<li>14</li>
+<li>15</li>
+<li>16</li>
+<li>17</li>
+<li>18</li>
+<li>19</li>
+<li>20</li>
+<li>21</li>
+<li>22</li>
+<li>23</li>
+<li>24</li>
+<li>25</li>
+<li>26</li>
+<li>27</li>
+<li>28</li>
+<li>29</li>
+<li>30</li>
+</ul>
+</div>
+<!-- October Starts             -->
+<div id="October">
+  <div id="txt"></div>   
+<div class="month">      
+<ul>
+<li class="prev">&#10094;</li>
+<li class="next">&#10095;</li>
+<li>
+October<br>
+<span style="font-size:18px">2021</span>
+</li>
+</ul>
+</div>
+
+<ul class="weekdays">
+<li>Sunday</li>
+<li>Monday</li>
+<li>Tueday</li>
+<li>Wenday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+</ul>
+
+<ul class="days">  
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li>1</li>
+<li><span class="active" onclick="Gandhi()"></span>2</li>
+<li>3</li>
+<li>4</li>
+<li>5</li>
+<li>6</li>
+<li>7</li>
+<li>8</li>
+<li>9</li>
+<li>10</li>
+<li>11</li>
+<li>12</li>
+<li>13</li>
+<li><span class="active" onclick="Navmi()">14</span></li>
+<li><span class="active" onclick="Dussehra()">15</span></li>
+<li>16</li>
+<li>17</li>
+<li>18</li>
+<li>19</li>
+<li>20</li>
+<li>21</li>
+<li>22</li>
+<li>23</li>
+<li>24</li>
+<li>25</li>
+<li>26</li>
+<li>27</li>
+<li>28</li>
+<li>29</li>
+<li>30</li>
+<li>31</li>
+</ul>
+</div>
+<!-- November Starts             -->
+<div id="November">
+  <div id="txt"></div>   
+<div class="month">      
+<ul>
+<li class="prev">&#10094;</li>
+<li class="next">&#10095;</li>
+<li>
+November<br>
+<span style="font-size:18px">2021</span>
+</li>
+</ul>
+</div>
+
+<ul class="weekdays">
+<li>Sunday</li>
+<li>Monday</li>
+<li>Tueday</li>
+<li>Wenday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+</ul>
+
+<ul class="days">  
+<li></li>
+<li>1</li>
+<li>2</li>
+<li>3</li>
+<li><span class="active" onclick="Diwali()">4</span></li>
+<li><span class="active" onclick="Govardhan()">5</span></li>
+<li><span class="active" onclick="Duj()">6</span></li>
+<li>7</li>
+<li>8</li>
+<li>9</li>
+<li><span class="active" onclick="Puja()">10</span></li>
+<li>11</li>
+<li>12</li>
+<li>13</li>
+<li>14</li>
+<li>15</li>
+<li>16</li>
+<li>17</li>
+<li>18</li>
+<li><span class="active" onclick="Nanak()">19</span></li>
+<li>20</li>
+<li>21</li>
+<li>22</li>
+<li>23</li>
+<li>24</li>
+<li>25</li>
+<li>26</li>
+<li>27</li>
+<li>28</li>
+<li>29</li>
+<li>30</li>
+</ul>
+</div>
+<!-- December Starts             -->
+<div id="December">
+  <div id="txt"></div>   
+<div class="month">      
+<ul>
+<li class="prev">&#10094;</li>
+<li class="next">&#10095;</li>
+<li>
+December<br>
+<span style="font-size:18px">2021</span>
+</li>
+</ul>
+</div>
+
+<ul class="weekdays">
+<li>Sunday</li>
+<li>Monday</li>
+<li>Tueday</li>
+<li>Wenday</li>
+<li>Thursday</li>
+<li>Friday</li>
+<li>Saturday</li>
+</ul>
+
+<ul class="days">  
+<li></li>
+<li></li>
+<li></li>
+<li>1</li>
+<li>2</li>
+<li>3</li>
+<li>4</li>
+<li>5</li>
+<li>6</li>
+<li>7</li>
+<li>8</li>
+<li>9</li>
+<li>10</li>
+<li>11</li>
+<li>12</li>
+<li>13</li>
+<li>14</li>
+<li>15</li>
+<li>16</li>
+<li>17</li>
+<li>18</li>
+<li>19</li>
+<li>20</li>
+<li>21</li>
+<li>22</li>
+<li>23</li>
+<li>24</li>
+<li><span class="active" onclick="Christmas()">25</span></li>
+<li>26</li>
+<li>27</li>
+<li>28</li>
+<li>29</li>
+<li>30</li>
+<li>31</li>
+</ul>
+</div>
+</div>
+<!-- Stylesheet Starts Here => -->
+<style>
+  *{	margin:0;	padding:0; }
+/* Add media queries for smaller screens */
+@media screen and (max-width:720px) {
+  .weekdays li, .days li {width: 13.1%;}
+}
+
+@media screen and (max-width: 420px) {
+  .weekdays li, .days li {width: 12.5%;}
+  .days li .active {padding: 2px;}
+}
+
+@media screen and (max-width: 290px) {
+  .weekdays li, .days li {width: 12.2%;}
+}
+@keyframes rotate
+{
+  from
+  {
+    transform: rotate(0deg);
+  }
+  to
+  {
+    transform: rotate(360deg);
+  }
+}
+@keyframes circle
+{
+  from
+  {
+    left: 49%;
+  }
+  to
+  {
+    left: 109%; , display: none;
+  }
+}
+@keyframes gayab
+{
+  0%
+  {
+    opacity: 100%;
+  }
+  100%
+  {
+    opacity: 0%;
+  }
+}
+@keyframes color
+{
+  from
+  {
+    background-color: #A9C9FF;
+    background-image: linear-gradient(180deg, #A9C9FF 0%, #FFBBEC 100%);
+  }
+  to
+  {
+    background: #1abc9c;
+  }
+}
+@keyframes up
+{
+  from
+  {
+    top: -4px;
+  }
+  to
+  {
+    top: -365px;
+  }
+}
+@keyframes down
+{
+  from
+  {
+    top: 344px;
+  }
+  to
+  {
+    top: 750px;
+  }
+}
+@keyframes break
+{
+  from
+  {
+    padding-top: 30px;
+  }
+  to
+  {
+    padding-top: 0px;
+  }
+}
+@keyframes np
+{
+    20%
+    {
+        border-bottom-left-radius: 110px;
+        border-top-right-radius: 121px;
+        /* background-color: #8EC5FC;
+        background-image: linear-gradient(62deg, #8EC5FC 0%, #E0C3FC 100%); */
+    }
+    60%
+    {
+        border-bottom-left-radius: 0px;
+        border-bottom-right-radius: 80px;
+        border-top-right-radius: 0px;
+        border-top-left-radius: 80px;
+        /* background-color: #FFDEE9;
+        background-image: linear-gradient(0deg, #FFDEE9 0%, #B5FFFC 100%); */
+    }
+    75%
+    {
+        border-bottom-left-radius: 110px;
+        border-top-right-radius: 121px;
+        transform: rotate3d(135, -4, 3, 31deg);
+        /* background-color: #FBDA61;
+        background-image: linear-gradient(45deg, #FBDA61 0%, #FF5ACD 100%); */
+    }
+    100%
+    {
+        border-bottom-left-radius: 0px;
+        border-bottom-right-radius: 80px;
+        border-top-right-radius: 0px;
+        border-top-left-radius: 80px;
+        background-color: #A9C9FF;
+        background-image: linear-gradient(180deg, #A9C9FF 0%, #FFBBEC 100%);
+    }
+}
+#Republic
+{
+  background: url(https://upload.wikimedia.org/wikipedia/commons/a/a1/Independence_Day_Proud_To_Be_Indian_4K_Photo.jpg);
+  background-repeat: no-repeat;
+  background-size: 75px;
+  background-position: -16px -1px;
+}
+.brgs
+{
+    height: 66px;
+    width: 226px;
+    position: absolute;
+    background-image: url(http://www.brgsgreaternoida.com/images/logo.png);
+    background-size: 226px 66px;
+    background-repeat: no-repeat;
+    top: 2px;
+    right: 5px;
+    z-index: 30000;
+    border-radius: 27px;
+    box-shadow: 3px 2px 0px 4px green;
+}
+.Made
+{
+    height: 41px;
+    width: 180px;
+    position: absolute;
+    font-size: 18px;
+    background-color: blue;
+    color: chocolate;
+    top: 615px;
+    right: 9px;
+    z-index: 30000;
+    text-align: center;
+    mix-blend-mode: normal;
+    border-radius: 27px;
+    box-shadow: 3px 2px 8px 7px #FFEB3B;
+}
+#Independence
+{
+  background: url("https://upload.wikimedia.org/wikipedia/commons/f/fb/Independence_Day_Background.jpg");
+  background-repeat: no-repeat;
+  background-size: 40px;
+}
+#np
+{
+  position: fixed;
+  display: flex;
+  list-style: none;
+  text-decoration: none;
+  right: 13vw;
+  top: 76px;
+  height: 172px;
+  width: 1361px;
+  z-index: 3000;
+  background-color: #FBDA61;
+  background-image: linear-gradient(45deg, #FBDA61 0%, #FF5ACD 100%);
+  border-bottom-left-radius: 110px;
+  border-top-right-radius: 121px;
+  box-shadow: -7px -2px 20px 4px black;
+  animation-name: np;  /*, gayab*/
+  animation-delay: 7s ,0s;
+  animation-iteration-count: 2 ;
+  animation-duration: 5s;
+  animation-direction: normal;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+.all
+{
+    display: inline-block;
+    text-decoration: none;
+}
+#np2
+{
+  position: fixed;
+  display: flex;
+  list-style: none;
+  text-decoration: none;
+  top: 442px;
+  height: 172px;
+  width: 1361px;
+  z-index: 3000;
+  background-color: #FBDA61;
+  background-image: linear-gradient(45deg, #FBDA61 0%, #FF5ACD 100%);
+  border-bottom-left-radius: 110px;
+  border-top-right-radius: 121px;
+  box-shadow: -7px -2px 20px 4px black;
+  animation-name: np; /*, gayab*/
+  animation-delay: 7s ,0s;
+  animation-iteration-count: 2;
+  animation-duration: 5s;
+  animation-direction: reverse;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+  right: 13vw;
+}
+.all span
+{
+  position: relative;
+  height: 5px;
+  text-decoration: none;
+  right: -30px;
+}
+ol span
+{
+  padding: 0vh 73px;
+  border-radius: 300vh;
+  align-self: center;
+  top: -7px;
+}
+a
+{
+  color: #34495e;
+  background-color: azure;
+  border-radius: 80px;
+  font-size: 20px;
+  text-shadow: 1px -1px 2px gold;
+  text-decoration: wavy darkturquoise 2px underline;
+}
+.month 
+{
+  padding: 40px 8px;
+  width: 97%;
+  background: #1abc9c;
+  text-align: center;
+  animation-name: color;
+  animation-timing-function: linear;
+  animation-duration: 30s;
+  animation-fill-mode: forwards;
+  animation-direction: alternate-reverse;
+  animation-iteration-count: infinite;
+}
+.month ul 
+{
+  margin: 0;
+  padding: 0;
+}
+
+.month ul li 
+{
+  color: darkblue;
+  font-size: 27px;
+  text-transform: uppercase;
+  letter-spacing: 30px;
+  background-color: cornsilk;
+  border-radius: 80px;
+  height: 70px;
+  right: 26px;
+  position: relative;
+  padding: 0px 209px;
+  top: -17px;
+  box-shadow: 0px 0px 14px 5px springgreen;
+}
+.month .prev 
+{
+  float: left;
+  padding-top: 30px;
+  animation-name: break;
+  animation-timing-function: linear;
+  animation-duration: 0.6s;
+  animation-fill-mode: forwards;
+  animation-direction: alternate-reverse;
+  animation-iteration-count: infinite;
+}
+
+.month .next 
+{
+  float: right;
+  padding-top: 30px;
+  animation-name: break;
+  animation-timing-function: linear;
+  animation-duration: 0.6s;
+  animation-fill-mode: forwards;
+  animation-direction: alternate-reverse;
+  animation-iteration-count: infinite;
+}
+
+.weekdays 
+{
+  position: relative;
+  right: 28px;
+  top: -54px;
+  width: 1353px;
+  margin: 39px;
+  padding: 33px 0px;
+  box-shadow: -11px -10px 2px black;
+  text-align: center;
+  background-color: azure;
+}
+.weekdays li 
+{
+  display: inline-block;
+  width: 13.6%;
+  color: #666;
+  text-align: center;
+  font-size: 28px;
+}
+.days 
+{
+  padding: 10px 0;
+  background: #eee;
+  margin: 0;
+}
+.days li 
+{
+  list-style-type: none;
+  display: inline-block;
+  width: 186px;
+  height: 47px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: teal;
+  background-color: gold;
+  position: relative;
+  right: -30px;
+  top: -99px;
+  text-shadow: 1px -1px 1px black;
+}
+.days li .active 
+{
+  padding: 5px;
+  background: dodgerblue;
+  color: gold;
+  border-radius: 89px;
+  box-shadow: 8px 5px 6px 0px darkblue;
+}
+body{
+	background:#eaeaea;
+	color:#fff;
+	font-size:18px;
+    font-family: 'Exo 2', sans-serif;
+    overflow: hidden;
+}
+
+a
+{
+    color: #34495e;
+    background-color: azure;
+    border-radius: 80px;
+    font-size: 20px;
+}
+/*WRAPPER*/
+#wrapper{ 
+	margin: 40px auto 0;	
+	width:266px; 
+	position:relative;
+}
+
+#txt{
+	color:#eaeaea;	
+}
+
+
+/*WHEEL*/
+#wheel
+{
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  position: absolute;
+  overflow: hidden;
+  box-shadow: rgba(0,0,0,0.2) 0px 0px 10px, rgba(0,0,0,0.05) 0px 3px 0px;
+  transform: rotate(0deg);
+  right: 418px;
+  top: 28px;
+}
+#wheel2
+{
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  position: absolute;
+  overflow: hidden;
+  border: 8px dotted lightgoldenrodyellow;
+  box-shadow: 2px 2px 12px 8px white;
+  transform: rotate(0deg);
+  right: 406px;
+  top: 23px;
+  z-index: 4000;
+  animation-name: rotate;
+  animation-timing-function: linear;
+  animation-duration: 60s;
+  animation-fill-mode: forwards;
+  animation-iteration-count: infinite;
+}
+#inner-wheel{
+	width:100%;
+	height:100%;
+	
+	-webkit-transition: all 6s cubic-bezier(0,.99,.44,.99);
+	-moz-transition:    all 6 cubic-bezier(0,.99,.44,.99);
+	-o-transition:      all 6s cubic-bezier(0,.99,.44,.99);
+	-ms-transition:     all 6s cubic-bezier(0,.99,.44,.99);
+	transition:         all 6s cubic-bezier(0,.99,.44,.99);	
+}
+
+#wheel div.sec
+{
+  position: absolute;
+  width: 22px;
+  height: 16px;
+  border-style: solid;
+  border-width: 383px 104px 0px 108px;
+  border-color: #19c transparent;
+  left: 192px;
+  top: 171px;
+  opacity: 1;
+}
+#wheel div.sec:nth-child(1){
+  top: 5px;
+	transform: rotate(60deg);
+	-webkit-transform: rotate(60deg);
+	-moz-transform: rotate(60deg);
+	-o-transform: rotate(60deg);
+	-ms-transform: rotate(60deg);
+  border-color: #16a085 transparent;	
+  width: 0px;
+  transform-origin: 0% 0%;
+}
+#wheel div.sec:nth-child(2)
+{
+  top: -38px;
+  transform: rotate(0deg);
+  -webkit-transform: rotate(0deg);
+  -moz-transform: rotate(120deg);
+  -o-transform: rotate(120deg);
+  -ms-transform: rotate(120deg);
+  border-color: #2980b9 transparent;
+  width: 0px;
+  z-index: 5;
+  transform-origin: 0% 0%;
+}
+#wheel div.sec:nth-child(3)
+{
+  top: -108px;
+  transform: rotate(180deg);
+  -webkit-transform: rotate(31deg);
+  -moz-transform: rotate(180deg);
+  -o-transform: rotate(180deg);
+  -ms-transform: rotate(180deg);
+  border-color: #34495e transparent;
+  width: 0px;
+  transform-origin: -10% 103%;
+}
+#wheel div.sec:nth-child(4)
+{
+  top: -91px;
+  transform: rotate(240deg);
+  -webkit-transform: rotate(63deg);
+  -moz-transform: rotate(240deg);
+  -o-transform: rotate(240deg);
+  -ms-transform: rotate(240deg);
+  border-color: #f39c12 transparent;
+  width: 0px;
+  transform-origin: 43% 102%;
+}
+#wheel div.sec:nth-child(5)
+{
+  top: -55px;
+  transform: rotate(300deg);
+  -webkit-transform: rotate(94deg);
+  -moz-transform: rotate(300deg);
+  -o-transform: rotate(300deg);
+  -ms-transform: rotate(300deg);
+  border-color: #d35400 transparent;
+  width: 0px;
+  transform-origin: 51% 94%;
+}
+#wheel div.sec:nth-child(6)
+{
+  top: 365px;
+  transform: rotate(360deg);
+  -webkit-transform: rotate(125deg);
+  -moz-transform: rotate(360deg);
+  -o-transform: rotate(360deg);
+  -ms-transform: rotate(360deg);
+  border-color: #c0392b transparent;
+  width: 0px;
+  transform-origin: 102% 40%;
+}
+#wheel div.sec:nth-child(7)
+{
+  top: 436px;
+  transform: rotate(360deg);
+  -webkit-transform: rotate(156deg);
+  -moz-transform: rotate(360deg);
+  -o-transform: rotate(360deg);
+  -ms-transform: rotate(360deg);
+  border-color: hotpink transparent;
+  width: 0px;
+  transform-origin: 77% 34%;
+}
+#wheel div.sec:nth-child(8)
+{
+    top: 351px;
+    transform: rotate(186deg);
+    border-color: gold transparent;
+    width: 0px;
+    transform-origin: 48% 46%;
+}
+#wheel div.sec:nth-child(9)
+{
+  top: 197px;
+  transform: rotate(360deg);
+  -webkit-transform: rotate(-152deg);
+  -moz-transform: rotate(360deg);
+  -o-transform: rotate(360deg);
+  -ms-transform: rotate(360deg);
+  border-color: deepskyblue transparent;
+  width: 0px;
+  transform-origin: 39% 67%;
+  z-index: 1000;
+}
+#wheel div.sec:nth-child(10)
+{
+  top: 181px;
+  transform: rotate(360deg);
+  -webkit-transform: rotate(-125deg);
+  -moz-transform: rotate(360deg);
+  -o-transform: rotate(360deg);
+  -ms-transform: rotate(360deg);
+  border-color: cyan transparent;
+  width: 19px;
+  transform-origin: 23% 71%;
+  z-index: 1000;
+}
+#wheel div.sec:nth-child(11)
+{
+  top: 134px;
+  transform: rotate(360deg);
+  -webkit-transform: rotate(265deg);
+  -moz-transform: rotate(360deg);
+  -o-transform: rotate(360deg);
+  -ms-transform: rotate(360deg);
+  border-color: #1abc9c transparent;
+  width: 0px;
+  transform-origin: 16% 76%;
+}
+#wheel div.sec:nth-child(12)
+{
+  top: -38px;
+  transform: rotate(360deg);
+  -webkit-transform: rotate(295deg);
+  -moz-transform: rotate(360deg);
+  -o-transform: rotate(360deg);
+  -ms-transform: rotate(360deg);
+  border-color: #c0392b transparent;
+  width: 17px;
+  transform-origin: 50% 98%;
+}
+#wheel div.sec:nth-child(13)
+{
+  top: -38px;
+  transform: rotate(353deg);
+  -webkit-transform: rotate(-33deg);
+  -moz-transform: rotate(360deg);
+  -o-transform: rotate(360deg);
+  -ms-transform: rotate(360deg);
+  border-color: dodgerblue transparent;
+  width: 15px;
+  transform-origin: 50% 97%;
+}
+#wheel div.sec .fa
+{
+  margin-top: -242px;
+  position: sticky;
+  color: rgba(0,0,0,0.2);
+  z-index: 10000000;
+  display: block;
+  font-size: 25px;
+  margin-left: -41px;
+  text-shadow: rgba(255, 255, 255, 0.1) 7px 2px 14px, rgba(0, 0, 0, 0.2) 1px 0px 0px;
+  box-shadow: 16px 0px 7px 7px;
+}
+#spin
+{
+  width: 5vw;
+  height: 10.5vh;
+  position: absolute;
+  font-size: 30px;
+  top: 36vh;
+  left: 48%;
+  margin: -34px 0 0 -34px;
+  border-radius: 64%;
+  box-shadow: red 0px 2px 0px 3px;
+  z-index: 10000;
+  background: #fff;
+  animation-name: bla;
+  animation-timing-function: linear;
+  animation-duration: 0.3s;
+  animation-fill-mode: forwards;
+  animation-iteration-count: 1;
+}
+#spin:after
+{
+    content: "Months";
+    text-align: center;
+    line-height: 68px;
+    color: darkblue;
+    text-shadow: -2px 1px 0px gold;
+    position: relative;
+    z-index: 100000;
+    width: 68px;
+    height: 68px;
+    display: block;
+}
+
+#spin:before
+{
+    content: "";
+    position: absolute;
+    width: 0px;
+    height: 0px;
+    border-style: solid;
+    border-width: 0 29px 37px 18px;
+    border-color: transparent transparent #ffffff transparent;
+    top: -11px;
+    left: 33px;
+}
+#spin:active:after{
+    font-size:50px;
+    color: crimson;	
+}
+#background-box1
+{
+  position: absolute;
+  height: 50vh;
+  width: 103vw;
+  background: -webkit-linear-gradient(to right, #00c3ff, #ffff1c); 
+  background: linear-gradient(to right, #00c3ff, #ffff1c);
+  top: -4px;
+  right: -2px;
+  animation-name: bla; /* up*/
+  animation-timing-function: linear;
+  animation-duration: 0.6s;
+  animation-fill-mode: forwards;
+  animation-direction: normal;
+  animation-iteration-count: 1;
+}
+#background-box2
+{
+  position: absolute;
+  height: 50vh;
+  width: 103vw;
+  background-color: #0093E9;
+  background-image: linear-gradient(160deg, #0093E9 0%, #80D0C7 100%);
+  top: 344px;
+  right: -4px;
+  animation-name: bla;   /* down */
+  animation-timing-function: linear;
+  animation-duration: 0.6s;
+  animation-fill-mode: forwards;
+  animation-direction: normal;
+  animation-iteration-count: 1;
+}
+#menu
+{
+  color: #0093E9;
+  background-color: blanchedalmond;
+  position: absolute;
+  top: 98px;
+  right: 46.5vw;
+  height: 29px;
+  width: 267px;
+  font-size: 24px;
+  border-radius: 80px;
+  z-index: 700;
+  text-align: center;
+  box-shadow: 3px 1px 2px 3px green;
+  display: none;
+}
+#January 
+{
+z-index: 1;
+position: absolute;
+top:0px;
+display: none;
+}
+#February
+{
+z-index: 0;
+position: absolute;
+display: none;
+top:0px;
+}
+#March
+{
+z-index: 1;
+position: absolute;
+top:0px;
+display: none;
+}
+#April
+{
+z-index: 1;
+position: absolute;
+top:0px;
+display: none;
+}
+#May
+{
+z-index: 1;
+position: absolute;
+top:0px;
+display: none;
+}
+#June
+{
+z-index: 1;
+position: absolute;
+display: none;
+top:0px
+}
+#July
+{
+z-index: 1;
+position: absolute;
+top:0px;
+display: none;
+}
+#Augest
+{
+z-index: 1;
+position: absolute;
+top:0px;
+display: none;
+}
+#September
+{
+z-index: 1;
+position: absolute;
+top:0px;
+display: none;
+}
+#October
+{
+z-index: 1;
+position: absolute;
+top:0px;
+display: none;
+}
+#November
+{
+z-index: 1;
+position: absolute;
+top:0px;
+display: none;
+}
+#December
+{
+z-index: 1;
+position: absolute;
+top:0px;
+display: none;
+}
+</style>
+<script>
+alert("(Note=> Each Festival Is Highlighted Just Click On Highlighted Date And Then You Would Be Able To See The Name Of The Festival)")
+alert('If You Again Want To Select The Month Then Kindly Double-Click Main Menu')
+document.addEventListener("DOMContentLoaded", function() {
+	var spin = document.getElementById("spin"),
+	spinBox = spin.getBoundingClientRect(),
+	centerPoint = window.getComputedStyle(spin).transformOrigin,
+	centers = centerPoint.split(" ");
+
+	function rotatespin(e) {
+		var spinEvent = e;
+       	if (e.targetTouches && e.targetTouches[0]) {
+          		e.preventDefault(); 
+          		spinEvent = e.targetTouches[0];
+          		mouseX = spinEvent.pageX;
+          		mouseY = spinEvent.pageY;
+    		} else {
+          		mouseX = e.clientX,
+          		mouseY = e.clientY;
+    		}
+
+ var centerY = spinBox.top + parseInt(centers[1]) - window.pageYOffset,
+ centerX = spinBox.left + parseInt(centers[0]) - window.pageXOffset,
+ radians = Math.atan2(mouseX - centerX, mouseY - centerY),
+ degrees = (radians * (180 / Math.PI) * -1) + 180; 
+ spin.style.transform = 'rotate('+degrees+'deg)';
+}
+window.addEventListener('mousemove', rotatespin);
+window.addEventListener('touchmove', rotatespin);
+window.addEventListener('touchstart', rotatespin);
+})
+function menu()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let first = document.getElementById('January')
+    let second = document.getElementById('February');
+    let third = document.getElementById('March');
+    let forth = document.getElementById('April');
+    let fifth = document.getElementById('May');
+    let six = document.getElementById('June');
+    let seven = document.getElementById('July');
+    let eighth = document.getElementById('Augest');
+    let ninth = document.getElementById('September');
+    let tenth = document.getElementById('October');
+    let eleven = document.getElementById('November');
+    let twelve = document.getElementById('December');
+    let menu = document.getElementById('menu')
+    let brgs = document.getElementsByClassName('brgs')
+    document.getElementById('jan');
+    bg.style.animationName = "bla";
+    bg2.style.animationName = "bla";
+    np.style.animationName = "bla";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "bla";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "bla";
+    first.style.display = "none";
+    second.style.display = "none";
+    third.style.display = "none";
+    forth.style.display = "none";
+    fifth.style.display = "none";
+    six.style.display = "none";
+    seven.style.display = "none";
+    eighth.style.display = "none";
+    ninth.style.display = "none";
+    tenth.style.display = "none";
+    eleven.style.display = "none";
+    twelve.style.display = "none";
+    menu.style.display = "none";
+    np2.style.display = "flex";
+    np.style.display = "flex";
+    brgs.style.top = "21px";
+}
+function first()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let first = document.getElementById('January')
+    let menu = document.getElementById('menu')
+    document.getElementById('jan');
+    bg.style.animationName = "up";
+    bg2.style.animationName = "down";
+    np.style.animationName = "gayab";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "gayab";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "circle";
+    first.style.display = "block";
+    menu.style.display = "block";
+    setTimeout(() => {
+        np2.style.display = "none";
+        np.style.display = "none";
+    }, 5000);
+}
+function second()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let second = document.getElementById('February');
+    let menu = document.getElementById('menu')
+    document.getElementById('jan');
+    bg.style.animationName = "up";
+    bg2.style.animationName = "down";
+    np.style.animationName = "gayab";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "gayab";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "circle";
+    second.style.display = "block";
+    menu.style.display = "block";
+    setTimeout(() => {
+        np2.style.display = "none";
+        np.style.display = "none";
+    }, 5000);
+}
+function third()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let third = document.getElementById('March')
+    let menu = document.getElementById('menu')
+    document.getElementById('jan');
+    bg.style.animationName = "up";
+    bg2.style.animationName = "down";
+    np.style.animationName = "gayab";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "gayab";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "circle";
+    third.style.display = "block";
+    menu.style.display = "block";
+    setTimeout(() => {
+        np2.style.display = "none";
+        np.style.display = "none";
+    }, 5000);
+}
+function forth()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let forth = document.getElementById('April')
+    let menu = document.getElementById('menu')
+    document.getElementById('jan');
+    bg.style.animationName = "up";
+    bg2.style.animationName = "down";
+    np.style.animationName = "gayab";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "gayab";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "circle";
+    forth.style.display = "block";
+    menu.style.display = "block";
+    setTimeout(() => {
+        np2.style.display = "none";
+        np.style.display = "none";
+    }, 5000);
+}
+function fifth()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let fifth = document.getElementById('May')
+    let menu = document.getElementById('menu')
+    document.getElementById('jan');
+    bg.style.animationName = "up";
+    bg2.style.animationName = "down";
+    np.style.animationName = "gayab";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "gayab";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "circle";
+    fifth.style.display = "block";
+    menu.style.display = "block";
+    setTimeout(() => {
+        np2.style.display = "none";
+        np.style.display = "none";
+    }, 5000);
+}
+function six()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let six = document.getElementById('June')
+    let menu = document.getElementById('menu')
+    document.getElementById('jan');
+    bg.style.animationName = "up";
+    bg2.style.animationName = "down";
+    np.style.animationName = "gayab";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "gayab";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "circle";
+    six.style.display = "block";
+    menu.style.display = "block";
+    setTimeout(() => {
+        np2.style.display = "none";
+        np.style.display = "none";
+    }, 5000);
+}
+function seven()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let seven = document.getElementById('July')
+    let menu = document.getElementById('menu')
+    document.getElementById('jan');
+    bg.style.animationName = "up";
+    bg2.style.animationName = "down";
+    np.style.animationName = "gayab";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "gayab";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "circle";
+    seven.style.display = "block";
+    menu.style.display = "block";
+    setTimeout(() => {
+        np2.style.display = "none";
+        np.style.display = "none";
+    }, 5000);
+}
+function eighth()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let eighth = document.getElementById('Augest')
+    let menu = document.getElementById('menu')
+    document.getElementById('jan');
+    bg.style.animationName = "up";
+    bg2.style.animationName = "down";
+    np.style.animationName = "gayab";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "gayab";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "circle";
+    eighth.style.display = "block";
+    menu.style.display = "block";
+    setTimeout(() => {
+        np2.style.display = "none";
+        np.style.display = "none";
+    }, 5000);
+}
+function ninth()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let ninth = document.getElementById('September')
+    let menu = document.getElementById('menu')
+    document.getElementById('jan');
+    bg.style.animationName = "up";
+    bg2.style.animationName = "down";
+    np.style.animationName = "gayab";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "gayab";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "circle";
+    ninth.style.display = "block";
+    menu.style.display = "block";
+    setTimeout(() => {
+        np2.style.display = "none";
+        np.style.display = "none";
+    }, 5000);
+}
+function tenth()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let tenth = document.getElementById('October')
+    let menu = document.getElementById('menu')
+    document.getElementById('jan');
+    bg.style.animationName = "up";
+    bg2.style.animationName = "down";
+    np.style.animationName = "gayab";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "gayab";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "circle";
+    tenth.style.display = "block";
+    menu.style.display = "block";
+    setTimeout(() => {
+        np2.style.display = "none";
+        np.style.display = "none";
+    }, 5000);
+}
+function eleven()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let eleven = document.getElementById('November')
+    let menu = document.getElementById('menu')
+    document.getElementById('jan');
+    bg.style.animationName = "up";
+    bg2.style.animationName = "down";
+    np.style.animationName = "gayab";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "gayab";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "circle";
+    eleven.style.display = "block";
+    menu.style.display = "block";
+    setTimeout(() => {
+        np2.style.display = "none";
+        np.style.display = "none";
+    }, 5000);
+}
+function twelve()
+{
+    let spin = document.getElementById('spin');
+    let bg = document.getElementById('background-box1');
+    let bg2 = document.getElementById('background-box2');
+    let np = document.getElementById('np');
+    let np2 = document.getElementById('np2');
+    let twelve = document.getElementById('December')
+    let menu = document.getElementById('menu')
+    document.getElementById('jan');
+    bg.style.animationName = "up";
+    bg2.style.animationName = "down";
+    np.style.animationName = "gayab";
+    np.style.animationIterationCount = "1";
+    np.style.animationDirection = "normal";
+    np.style.animationDelay = "0s";
+    np.style.animationDuration = "2s";
+    np2.style.animationName = "gayab";
+    np2.style.animationIterationCount = "1";
+    np2.style.animationDirection = "normal";
+    np2.style.animationDelay = "0s";
+    np2.style.animationDuration = "2s";
+    spin.style.animationName = "circle";
+    twelve.style.display = "block";
+    menu.style.display = "block";
+    setTimeout(() => {
+        np2.style.display = "none";
+        np.style.display = "none";
+    }, 5000);
+}
+// Festival Click Events Start From Here=> 
+function lohri()
+{
+    alert("Festival is Lohri");
+}
+function Sankranti()
+{
+    alert("Festival is Makar Sankranti");
+}
+function Guru()
+{
+    alert("Festival is Guru Govind Singh Jayanti");
+}
+function Republic()
+{
+    alert("Festival is Republic Day");
+}
+function Vasant()
+{
+    alert("Festival is Vasant Panchami");
+}
+function Shivaji()
+{
+    alert("Festival is Shivaji Jayanti");
+}
+function Shivaratri()
+{
+    alert("Festival is Maha Shivaratri");
+}
+function Holi()
+{
+    alert("Festival is Holi");
+}
+function Vaisakhi()
+{
+    alert("Festival is Vaisakhi");
+}
+function Rama()
+{
+    alert("Festival is Rama Navami");
+}
+function Mahavir()
+{
+    alert("Festival is Mahavir Jayanti");
+}
+function Ramzan()
+{
+    alert("Festival is Ramzan ld/Eid-ul-Fitar");
+}
+function Buddha()
+{
+    alert("Festival is Buddha Purnima/Vesak");
+}
+function Independence()
+{
+    alert("Festival is Independence Day");
+}
+function Onam()
+{
+    alert("Festival is Onam");
+}
+function Rakhi()
+{
+    alert("Festival is Raksha Bandhan(Rakhi)");
+}
+function Janmashtami()
+{
+    alert("Festival is Janmashtami");
+}
+function Ganesh()
+{
+    alert("Festival is Mahavir Ganesh Chaturthi/Vinayaka Chaturthi");
+}
+function Gandhi()
+{
+    alert("Festival is Mahatma Gandhi Jayanti");
+}
+function Navmi()
+{
+    alert("Festival is Maha Navmi");
+}
+function Dussehra()
+{
+    alert("Festival is Dussehra");
+}
+function Diwali()
+{
+    alert("Festival is Diwali/Deepavali");
+}
+function Govardhan()
+{
+    alert("Festival is Govardhan");
+}
+function Duj()
+{
+    alert("Festival is Bhai Duj");
+}
+function Puja()
+{
+    alert("Festival is Chhat Puja");
+}
+function Nanak()
+{
+    alert("Festival is Guru Nanak Jayanti");
+}
+function Christmas()
+{
+    alert("Festival is Christmas");
+}
+// Festivals Events Ends Here ^-^
+</script>
+</body>
+</html>
